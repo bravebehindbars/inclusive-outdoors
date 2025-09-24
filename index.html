@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inclusive Outdoors</title>
+  <link rel="stylesheet" href="style4.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+  <header>
+    <h1>Inclusive Outdoors</h1>
+    <nav>
+      <ul>
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#guides">Activity Guides</a></li>
+        <li><a href="#map">Interactive Map</a></li>
+        <li><a href="#feedback">Community Feedback</a></li>
+        <li><a href="#involved">Get Involved</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="mission">
+      <h2>Our Mission</h2>
+      <p>Our mission is to ensure that every child, regardless of ability, has the opportunity to explore, connect with, and enjoy the outdoors. We are committed to breaking down barriers and creating inclusive, accessible outdoor experiences that inspire confidence, foster growth, and celebrate the joy of nature for all children.
+</p>
+    </section>
+
+    <section id="Activity Guides">
+  <h2>Accessible Outdoor Fun for Every Ability</h2>
+  <p>Explore these national and local resources, guides, and organizations that help make outdoor experiences accessible and inclusive for children of all abilities:</p>
+
+  <h3>🌲 National Guides & Toolkits</h3>
+  <ul>
+    <li><a href="https://www.childrenandnature.org/resources/connecting-children-of-all-abilities-to-nature-play-and-therapeutic-gardens/" target="_blank">Children & Nature Network – Inclusive Nature Play & Therapeutic Gardens Toolkit</a></li>
+    <li><a href="https://www.nps.gov/articles/000/nps-guidebooks-and-accessibility.htm" target="_blank">Disabled Hiker’s Guide via National Park Service</a></li>
+    <li><a href="https://idyllarbor.com/product/inclusive-outdoor-recreation-for-persons-with-disabilities-protocols-and-activities/" target="_blank">Inclusive Outdoor Recreation Handbook (Idyll Arbor)</a></li>
+  </ul>
+
+  <h3>🧩 Inclusive Playgrounds & Organizations</h3>
+  <ul>
+    <li><a href="https://shanesinspiration.org/" target="_blank">Shane’s Inspiration – Inclusive Playground Builder</a></li>
+    <li><a href="https://www.playcore.com/inclusiveplay" target="_blank">PlayCore's Inclusive Play Resources</a></li>
+    <li><a href="https://www.inclusiveplaygrounds.net/" target="_blank">InclusivePlaygrounds.net – Planning & Funding Tools</a></li>
+  </ul>
+
+  <h3>🏖️ Adaptive Outdoor Activity Programs</h3>
+  <ul>
+    <li><a href="https://www.accessurf.org/" target="_blank">AccesSurf – Adaptive Surf & Beach Activities in Hawaii</a></li>
+    <li><a href="https://www.inclusionproject.org/" target="_blank">National Inclusion Project – Let’s ALL Play Camp Programs</a></li>
+    <li><a href="https://www.nchpad.org/Directories/Inclusive~Playgrounds" target="_blank">NCHPAD – Inclusive Playgrounds & Activities Directory</a></li>
+  </ul>
+
+  <h3>🏕️ Inclusive Camps & Outdoor Centers</h3>
+  <ul>
+    <li><a href="https://www.campforall.org/" target="_blank">Camp for All (Texas) – Barrier-Free Outdoor Camp</a></li>
+    <li><a href="https://campingunlimited.org/" target="_blank">Camp Krem (California) – Inclusive Outdoor Programs</a></li>
+    <li><a href="https://discovernac.org/" target="_blank">National Ability Center (Utah) – Adaptive Outdoor Recreation</a></li>
+    <li><a href="https://www.campcapella.org/" target="_blank">Camp Capella (Maine) - Overnight & Day Camp</a></li>
+  </ul>
+
+  <h3> Parks & Public Spaces with Inclusive Designs</h3>
+  <ul>
+    <li><a href="https://www.tpl.org/blog/outdoor-spaces-all-abilities" target="_blank">Trust for Public Land – Inclusive Parks Across the U.S.</a></li>
+    <li><a href="https://www.sinclair-rec.com/news/a-dream-realized-a-new-inclusive-playground-in-lawrenceburg-indiana/" target="_blank">Arch Street Park (Indiana) – Inclusive Community Playground</a></li>
+    <li><a href="https://www.michigansthumb.com/news/article/bay-port-ada-playground-20809161.php" target="_blank">Bay Port Playground (Michigan) – ADA-Compliant Outdoor Space</a></li>
+    <li><a href="https://www.chron.com/life/wildlife/article/texas-parks-wheelchairs-20317032.php" target="_blank">Texas State Parks – Adaptive Equipment & Accessibility Features</a></li>
+  </ul>
+</section>
+
+    </section>
+
+    <section id="map">
+      <h2>Inclusive Parks & Trails Map</h2>
+      <div id="mapid" style="height: 400px;"></div>
+    </section>
+
+    <section id="feedback">
+      <h2>Share Your Experience</h2>
+      <form id="feedback-form">
+        <input type="text" placeholder="Park Name" required />
+        <textarea placeholder="Your comment..." required></textarea>
+        <label>Rating:
+          <select>
+            <option value="5">5 - Excellent</option>
+            <option value="4">4 - Good</option>
+            <option value="3">3 - Average</option>
+            <option value="2">2 - Poor</option>
+            <option value="1">1 - Not Accessible</option>
+          </select>
+        </label>
+        <button type="submit">Submit</button>
+      </form>
+     <h3>Visitor Comments</h3>  
+  <div id="feedback-list"></div>
+    </section>
+
+    <section id="involved">
+      <h2>Get Involved</h2>
+      <p>Support the mission by donating or volunteering with these organizations:</p>
+      <ul>
+        <li><a href="https://www.naaee.org" target="_blank">North American Association for Environmental Education</a></li>
+        <li><a href="https://www.nrpa.org" target="_blank">National Recreation and Park Association</a></li>
+        <li><a href="https://www.outdoorsforall.org/" target="_blank">Outdoors for All Foundation</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Inclusive Outdoors. All rights reserved.</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
